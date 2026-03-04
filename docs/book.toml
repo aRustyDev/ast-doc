@@ -1,0 +1,12 @@
+[book]
+title = "ast-doc"
+authors = ["aRustyDev"]
+language = "en"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+git-repository-url = "https://github.com/yourusername/ast-doc"
+edit-url-template = "https://github.com/yourusername/ast-doc/edit/main/docs/{path}"

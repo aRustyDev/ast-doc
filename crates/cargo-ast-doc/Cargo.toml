@@ -1,0 +1,14 @@
+[package]
+name = "cargo-ast-doc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "Cargo subcommand for ast-doc"
+
+[[bin]]
+name = "cargo-ast-doc"
+path = "src/main.rs"
+
+[dependencies]
+ast-doc.workspace = true
